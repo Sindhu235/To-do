@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Todo App</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="app">
+        <h1>Todo List</h1>
+
+        <div class="form">
+            <input type="text" id="taskInput" placeholder="Enter task">
+
+            <select id="categoryInput">
+                <option>Personal</option>
+                <option>Work</option>
+                <option>Study</option>
+                <option>Shopping</option>
+            </select>
+
+            <select id="priorityInput">
+                <option value="high">High Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="low">Low Priority</option>
+            </select>
+
+            <input type="date" id="dateInput">
+            <input type="time" id="timeInput">
+
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <input type="text" id="searchInput" placeholder="Search tasks" oninput="renderTasks()">
+
+        <div class="filters">
+            <button onclick="setFilter('all')">All</button>
+            <button onclick="setFilter('completed')">Completed</button>
+            <button onclick="setFilter('pending')">Pending</button>
+            <button onclick="toggleTheme()">Dark / Light</button>
+        </div>
+
+        <div class="dashboard">
+            <p>Total: <span id="totalCount">0</span></p>
+            <p>Completed: <span id="completedCount">0</span></p>
+            <p>Pending: <span id="pendingCount">0</span></p>
+            <p>Progress: <span id="progressCount">0%</span></p>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

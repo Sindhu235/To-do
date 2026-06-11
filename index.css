@@ -1,0 +1,73 @@
+:root {
+    --bg: #f4f4f4;
+    --text: #222;
+    --card: white;
+}
+
+body.dark {
+    --bg: #222;
+    --text: white;
+    --card: #333;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.app {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.form,
+.filters,
+.dashboard,
+.task {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+}
+
+.task {
+    background: var(--card);
+    padding: 12px;
+    align-items: center;
+    border-left: 6px solid gray;
+}
+
+.task p {
+    margin: 0;
+    flex: 1;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: lightgray;
+}
+
+.high {
+    border-left-color: red;
+}
+
+.medium {
+    border-left-color: orange;
+}
+
+.low {
+    border-left-color: green;
+}
+
+.overdue {
+    color: red;
+    font-weight: bold;
+}
